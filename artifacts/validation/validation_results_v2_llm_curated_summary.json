@@ -1,0 +1,24 @@
+{
+  "original": {
+    "mean_word_count": 218.8,
+    "mean_ai_markers_per_1000": 24.547,
+    "mean_water_phrases_per_1000": 0.386,
+    "mean_water_verbs_per_1000": 4.17
+  },
+  "generic_llm_polish": {
+    "mean_word_count": 188.3,
+    "mean_ai_markers_per_1000": 14.111,
+    "mean_water_phrases_per_1000": 2.11,
+    "mean_water_verbs_per_1000": 3.698
+  },
+  "water_skill_revision": {
+    "mean_word_count": 194.8,
+    "mean_ai_markers_per_1000": 6.295,
+    "mean_water_phrases_per_1000": 7.262,
+    "mean_water_verbs_per_1000": 16.439
+  },
+  "generic_similarity_to_original": 0.1707,
+  "water_skill_similarity_to_original": 0.1287,
+  "n_passages": 10,
+  "method_note": "Formal LLM validation using the same model for generic polish and water-skill prompt revision."
+}

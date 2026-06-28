@@ -1,0 +1,93 @@
+group,category,pattern,count,per_million
+water,evidence_frames,\bresults (?:show|showed|indicate|indicated|suggest|suggested|demonstrate|demonstrated)\b,590,243.726
+water,evidence_frames,\bfindings (?:show|showed|indicate|indicated|suggest|suggested|reveal|revealed)\b,201,83.032
+water,evidence_frames,\bour results (?:show|showed|indicate|indicated|suggest|suggested)\b,75,30.982
+water,evidence_frames,\bthis study (?:shows|showed|demonstrates|demonstrated|suggests|suggested|indicates|indicated)\b,85,35.113
+water,method_frames,\bwe (?:used|applied|evaluated|assessed|estimated|quantified|measured|monitored|simulated|compared)\b,606,250.335
+water,method_frames,\bwas (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,1619,668.8
+water,method_frames,\bwere (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,1045,431.684
+water,association_frames,\bwas associated with\b,47,19.415
+water,association_frames,\bwere associated with\b,34,14.045
+water,association_frames,\bwas correlated with\b,1,0.413
+water,association_frames,\bwere correlated with\b,2,0.826
+water,association_frames,\bcan be attributed to\b,121,49.984
+water,association_frames,\bmay be attributed to\b,26,10.74
+water,ai_generic_frames,\bkey findings (?:indicate|reveal|include|suggest)\b,1,0.413
+water,ai_generic_frames,\bconclusion (?:highlights|provides|emphasizes)\b,0,0.0
+water,ai_generic_frames,\bdeeper understanding\b,13,5.37
+water,ai_generic_frames,\bsignificant implications\b,17,7.023
+water,ai_generic_frames,\bmethodology employed\b,1,0.413
+water,ai_generic_frames,\butilizing (?:a )?combination\b,0,0.0
+water,ai_generic_frames,\bplays a crucial role\b,32,13.219
+water,ai_generic_frames,\bcritical role\b,102,42.136
+water,ai_generic_frames,\brobust framework\b,20,8.262
+water,ai_generic_frames,\bcomplex interplay\b,15,6.196
+general,evidence_frames,\bresults (?:show|showed|indicate|indicated|suggest|suggested|demonstrate|demonstrated)\b,397,268.029
+general,evidence_frames,\bfindings (?:show|showed|indicate|indicated|suggest|suggested|reveal|revealed)\b,196,132.327
+general,evidence_frames,\bour results (?:show|showed|indicate|indicated|suggest|suggested)\b,77,51.985
+general,evidence_frames,\bthis study (?:shows|showed|demonstrates|demonstrated|suggests|suggested|indicates|indicated)\b,23,15.528
+general,method_frames,\bwe (?:used|applied|evaluated|assessed|estimated|quantified|measured|monitored|simulated|compared)\b,585,394.955
+general,method_frames,\bwas (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,867,585.343
+general,method_frames,\bwere (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,585,394.955
+general,association_frames,\bwas associated with\b,87,58.737
+general,association_frames,\bwere associated with\b,54,36.457
+general,association_frames,\bwas correlated with\b,2,1.35
+general,association_frames,\bwere correlated with\b,1,0.675
+general,association_frames,\bcan be attributed to\b,27,18.229
+general,association_frames,\bmay be attributed to\b,4,2.701
+general,ai_generic_frames,\bkey findings (?:indicate|reveal|include|suggest)\b,0,0.0
+general,ai_generic_frames,\bconclusion (?:highlights|provides|emphasizes)\b,0,0.0
+general,ai_generic_frames,\bdeeper understanding\b,9,6.076
+general,ai_generic_frames,\bsignificant implications\b,3,2.025
+general,ai_generic_frames,\bmethodology employed\b,1,0.675
+general,ai_generic_frames,\butilizing (?:a )?combination\b,0,0.0
+general,ai_generic_frames,\bplays a crucial role\b,12,8.102
+general,ai_generic_frames,\bcritical role\b,40,27.005
+general,ai_generic_frames,\brobust framework\b,2,1.35
+general,ai_generic_frames,\bcomplex interplay\b,15,10.127
+environmental,evidence_frames,\bresults (?:show|showed|indicate|indicated|suggest|suggested|demonstrate|demonstrated)\b,834,256.076
+environmental,evidence_frames,\bfindings (?:show|showed|indicate|indicated|suggest|suggested|reveal|revealed)\b,239,73.384
+environmental,evidence_frames,\bour results (?:show|showed|indicate|indicated|suggest|suggested)\b,140,42.986
+environmental,evidence_frames,\bthis study (?:shows|showed|demonstrates|demonstrated|suggests|suggested|indicates|indicated)\b,62,19.037
+environmental,method_frames,\bwe (?:used|applied|evaluated|assessed|estimated|quantified|measured|monitored|simulated|compared)\b,928,284.938
+environmental,method_frames,\bwas (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,1889,580.009
+environmental,method_frames,\bwere (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,1471,451.664
+environmental,association_frames,\bwas associated with\b,55,16.888
+environmental,association_frames,\bwere associated with\b,52,15.966
+environmental,association_frames,\bwas correlated with\b,4,1.228
+environmental,association_frames,\bwere correlated with\b,4,1.228
+environmental,association_frames,\bcan be attributed to\b,100,30.705
+environmental,association_frames,\bmay be attributed to\b,49,15.045
+environmental,ai_generic_frames,\bkey findings (?:indicate|reveal|include|suggest)\b,3,0.921
+environmental,ai_generic_frames,\bconclusion (?:highlights|provides|emphasizes)\b,1,0.307
+environmental,ai_generic_frames,\bdeeper understanding\b,24,7.369
+environmental,ai_generic_frames,\bsignificant implications\b,21,6.448
+environmental,ai_generic_frames,\bmethodology employed\b,3,0.921
+environmental,ai_generic_frames,\butilizing (?:a )?combination\b,0,0.0
+environmental,ai_generic_frames,\bplays a crucial role\b,27,8.29
+environmental,ai_generic_frames,\bcritical role\b,98,30.09
+environmental,ai_generic_frames,\brobust framework\b,10,3.07
+environmental,ai_generic_frames,\bcomplex interplay\b,28,8.597
+ai_machine,evidence_frames,\bresults (?:show|showed|indicate|indicated|suggest|suggested|demonstrate|demonstrated)\b,196,2172.829
+ai_machine,evidence_frames,\bfindings (?:show|showed|indicate|indicated|suggest|suggested|reveal|revealed)\b,196,2172.829
+ai_machine,evidence_frames,\bour results (?:show|showed|indicate|indicated|suggest|suggested)\b,80,886.869
+ai_machine,evidence_frames,\bthis study (?:shows|showed|demonstrates|demonstrated|suggests|suggested|indicates|indicated)\b,5,55.429
+ai_machine,method_frames,\bwe (?:used|applied|evaluated|assessed|estimated|quantified|measured|monitored|simulated|compared)\b,20,221.717
+ai_machine,method_frames,\bwas (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,3,33.258
+ai_machine,method_frames,\bwere (?:used|applied|estimated|measured|calculated|evaluated|assessed)\b,8,88.687
+ai_machine,association_frames,\bwas associated with\b,0,0.0
+ai_machine,association_frames,\bwere associated with\b,0,0.0
+ai_machine,association_frames,\bwas correlated with\b,0,0.0
+ai_machine,association_frames,\bwere correlated with\b,0,0.0
+ai_machine,association_frames,\bcan be attributed to\b,5,55.429
+ai_machine,association_frames,\bmay be attributed to\b,1,11.086
+ai_machine,ai_generic_frames,\bkey findings (?:indicate|reveal|include|suggest)\b,135,1496.591
+ai_machine,ai_generic_frames,\bconclusion (?:highlights|provides|emphasizes)\b,5,55.429
+ai_machine,ai_generic_frames,\bdeeper understanding\b,42,465.606
+ai_machine,ai_generic_frames,\bsignificant implications\b,42,465.606
+ai_machine,ai_generic_frames,\bmethodology employed\b,26,288.232
+ai_machine,ai_generic_frames,\butilizing (?:a )?combination\b,15,166.288
+ai_machine,ai_generic_frames,\bplays a crucial role\b,21,232.803
+ai_machine,ai_generic_frames,\bcritical role\b,7,77.601
+ai_machine,ai_generic_frames,\brobust framework\b,14,155.202
+ai_machine,ai_generic_frames,\bcomplex interplay\b,33,365.833

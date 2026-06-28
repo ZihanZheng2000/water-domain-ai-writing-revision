@@ -1,0 +1,12 @@
+{
+  "source_file": "artifacts\\corpus\\ai_baseline\\cognisal_mdaigt_academic_sample.csv",
+  "total_rows": 1100,
+  "total_machine_rows": 535,
+  "candidate_passages": 44,
+  "selected_passages": 44,
+  "target_passages": 50,
+  "shortfall": 6,
+  "min_words": 80,
+  "max_words": 260,
+  "selection_rule": "machine-labeled public AI passages, 80-260 words, ranked by water/environment/AI-generic keyword score"
+}

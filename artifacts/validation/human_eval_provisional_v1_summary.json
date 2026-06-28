@@ -1,0 +1,26 @@
+{
+  "generic_llm_polish": {
+    "mean_field_fit": 3.418,
+    "mean_scientific_precision": 4.609,
+    "mean_journal_register": 3.518,
+    "mean_ai_style_reduction": 3.455,
+    "mean_meaning_preservation": 4.707,
+    "mean_overall": 3.941
+  },
+  "water_skill_revision": {
+    "mean_field_fit": 4.134,
+    "mean_scientific_precision": 4.461,
+    "mean_journal_register": 4.33,
+    "mean_ai_style_reduction": 4.009,
+    "mean_meaning_preservation": 4.525,
+    "mean_overall": 4.292
+  },
+  "winner_counts_by_overall": {
+    "water_skill_revision": 41,
+    "generic_llm_polish": 1,
+    "tie": 2
+  },
+  "n_passages": 44,
+  "reviewer": "Codex provisional reviewer",
+  "limitation": "This is a proxy human evaluation for planning, not a blinded independent expert evaluation."
+}

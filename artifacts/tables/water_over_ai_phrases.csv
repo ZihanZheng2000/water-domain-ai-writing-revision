@@ -1,0 +1,501 @@
+term,target_count,reference_count,target_per_million,reference_per_million,log_ratio,target_doc_freq,contrast
+water quality,1660,0,947.059,0.0,4.79931,386,water_over_ai
+drinking water,1312,0,748.519,0.0,4.56413,280,water_over_ai
+soil moisture,1210,0,690.326,0.0,4.48323,158,water_over_ai
+full size,826,0,471.247,0.0,4.10164,137,water_over_ai
+open access,798,0,455.273,0.0,4.06717,303,water_over_ai
+alternative text,754,0,430.17,0.0,4.01049,242,water_over_ai
+image generated,670,0,382.247,0.0,3.89246,158,water_over_ai
+text image generated,669,0,381.676,0.0,3.89097,157,water_over_ai
+text image,669,0,381.676,0.0,3.89097,157,water_over_ai
+alternative text image,669,0,381.676,0.0,3.89097,157,water_over_ai
+original image,666,0,379.965,0.0,3.88648,146,water_over_ai
+png larger,659,0,375.971,0.0,3.87592,142,water_over_ai
+download png larger,659,0,375.971,0.0,3.87592,142,water_over_ai
+larger image tiff,659,0,375.971,0.0,3.87592,142,water_over_ai
+download png,659,0,375.971,0.0,3.87592,142,water_over_ai
+larger image,659,0,375.971,0.0,3.87592,142,water_over_ai
+image tiff original,659,0,375.971,0.0,3.87592,142,water_over_ai
+tiff original image,659,0,375.971,0.0,3.87592,142,water_over_ai
+png larger image,659,0,375.971,0.0,3.87592,142,water_over_ai
+image tiff,659,0,375.971,0.0,3.87592,142,water_over_ai
+tiff original,659,0,375.971,0.0,3.87592,142,water_over_ai
+generated full,640,0,365.131,0.0,3.84669,129,water_over_ai
+size image,640,0,365.131,0.0,3.84669,129,water_over_ai
+full size image,640,0,365.131,0.0,3.84669,129,water_over_ai
+generated full size,640,0,365.131,0.0,3.84669,129,water_over_ai
+image generated full,640,0,365.131,0.0,3.84669,129,water_over_ai
+surface water,636,0,362.849,0.0,3.84042,243,water_over_ai
+wastewater treatment,581,0,331.471,0.0,3.75005,186,water_over_ai
+river basin,569,0,324.624,0.0,3.7292,163,water_over_ai
+water supply,516,0,294.387,0.0,3.63151,197,water_over_ai
+water balance,504,0,287.541,0.0,3.608,111,water_over_ai
+water resources,499,0,284.688,0.0,3.59804,254,water_over_ai
+review editing,470,0,268.143,0.0,3.53823,138,water_over_ai
+water level,467,0,266.432,0.0,3.53184,94,water_over_ai
+writing review,460,0,262.438,0.0,3.51675,131,water_over_ai
+water management,459,0,261.867,0.0,3.51458,224,water_over_ai
+writing review editing,458,0,261.297,0.0,3.5124,131,water_over_ai
+water treatment,449,0,256.162,0.0,3.49257,144,water_over_ai
+competing interests,409,0,233.342,0.0,3.39937,202,water_over_ai
+water sources,380,0,216.797,0.0,3.32592,153,water_over_ai
+water samples,372,0,212.232,0.0,3.30467,117,water_over_ai
+water insecurity,346,0,197.399,0.0,3.23232,48,water_over_ai
+author declared,344,0,196.258,0.0,3.22653,172,water_over_ai
+water sanitation,343,0,195.687,0.0,3.22362,116,water_over_ai
+standard deviation,325,0,185.418,0.0,3.1698,154,water_over_ai
+water availability,319,0,181.995,0.0,3.15119,132,water_over_ai
+water storage,311,0,177.431,0.0,3.12584,126,water_over_ai
+dry season,310,0,176.86,0.0,3.12262,90,water_over_ai
+download xlsx,306,0,174.578,0.0,3.10965,138,water_over_ai
+print version,305,0,174.008,0.0,3.10639,138,water_over_ai
+download print,305,0,174.008,0.0,3.10639,138,water_over_ai
+download print version,305,0,174.008,0.0,3.10639,138,water_over_ai
+print version download,303,0,172.867,0.0,3.09982,137,water_over_ai
+version download xlsx,303,0,172.867,0.0,3.09982,137,water_over_ai
+version download,303,0,172.867,0.0,3.09982,137,water_over_ai
+journals books,300,0,171.155,0.0,3.08988,100,water_over_ai
+groundwater level,298,0,170.014,0.0,3.08321,36,water_over_ai
+groundwater recharge,292,0,166.591,0.0,3.0629,81,water_over_ai
+water scarcity,292,0,166.591,0.0,3.0629,122,water_over_ai
+water systems,288,0,164.309,0.0,3.04913,118,water_over_ai
+removal efficiency,288,0,164.309,0.0,3.04913,87,water_over_ai
+hydrological model,277,0,158.033,0.0,3.01026,99,water_over_ai
+creative commons,273,0,155.751,0.0,2.99574,236,water_over_ai
+land cover,273,0,155.751,0.0,2.99574,111,water_over_ai
+original draft,273,0,155.751,0.0,2.99574,144,water_over_ai
+samples collected,270,0,154.04,0.0,2.98471,125,water_over_ai
+water resource,268,0,152.899,0.0,2.97729,166,water_over_ai
+water levels,266,0,151.758,0.0,2.96981,94,water_over_ai
+piped water,263,0,150.046,0.0,2.95849,55,water_over_ai
+writing original,262,0,149.476,0.0,2.95469,133,water_over_ai
+writing original draft,262,0,149.476,0.0,2.95469,133,water_over_ai
+preferential flow,259,0,147.764,0.0,2.94319,47,water_over_ai
+last access,254,0,144.911,0.0,2.92374,100,water_over_ai
+precipitation events,244,0,139.206,0.0,2.88365,79,water_over_ai
+household water,243,0,138.636,0.0,2.87955,66,water_over_ai
+soil water,241,0,137.495,0.0,2.87131,86,water_over_ai
+snow cover,236,0,134.642,0.0,2.85039,45,water_over_ai
+bibtex endnote,230,0,131.219,0.0,2.82469,230,water_over_ai
+land surface,229,0,130.648,0.0,2.82034,82,water_over_ai
+authors necessarily,227,0,129.507,0.0,2.81159,225,water_over_ai
+water infrastructure,221,0,126.084,0.0,2.78486,67,water_over_ai
+rainfall events,221,0,126.084,0.0,2.78486,80,water_over_ai
+water demand,220,0,125.514,0.0,2.78033,75,water_over_ai
+surface runoff,219,0,124.943,0.0,2.77579,87,water_over_ai
+water source,216,0,123.232,0.0,2.76203,102,water_over_ai
+mean annual,216,0,123.232,0.0,2.76203,91,water_over_ai
+financial support,215,0,122.661,0.0,2.7574,195,water_over_ai
+water access,214,0,122.091,0.0,2.75275,81,water_over_ai
+surface area,213,0,121.52,0.0,2.74807,88,water_over_ai
+hydrological processes,206,0,117.527,0.0,2.71474,123,water_over_ai
+air temperature,203,0,115.815,0.0,2.7001,81,water_over_ai
+flood risk,203,0,115.815,0.0,2.7001,76,water_over_ai
+tap water,202,0,115.245,0.0,2.69518,45,water_over_ai
+google scholar,201,0,114.674,0.0,2.69023,30,water_over_ai
+books databases,200,0,114.103,0.0,2.68525,100,water_over_ai
+hydrological models,200,0,114.103,0.0,2.68525,90,water_over_ai
+journals books databases,200,0,114.103,0.0,2.68525,100,water_over_ai
+please wait,200,0,114.103,0.0,2.68525,100,water_over_ai
+environ sci,200,0,114.103,0.0,2.68525,101,water_over_ai
+water res,200,0,114.103,0.0,2.68525,101,water_over_ai
+publisher note,200,0,114.103,0.0,2.68525,200,water_over_ai
+este site,200,0,114.103,0.0,2.68525,100,water_over_ai
+download links,200,0,114.103,0.0,2.68525,100,water_over_ai
+environ sci water,199,0,113.533,0.0,2.68025,100,water_over_ai
+sci water,199,0,113.533,0.0,2.68025,100,water_over_ai
+sci water res,199,0,113.533,0.0,2.68025,100,water_over_ai
+random forest,199,0,113.533,0.0,2.68025,57,water_over_ai
+annual precipitation,194,0,110.68,0.0,2.65487,92,water_over_ai
+organic matter,194,0,110.68,0.0,2.65487,115,water_over_ai
+water governance,194,0,110.68,0.0,2.65487,73,water_over_ai
+time step,193,0,110.11,0.0,2.64971,78,water_over_ai
+potential evapotranspiration,193,0,110.11,0.0,2.64971,69,water_over_ai
+author contributions,192,0,109.539,0.0,2.64453,192,water_over_ai
+water consumption,192,0,109.539,0.0,2.64453,50,water_over_ai
+irrigation water,188,0,107.257,0.0,2.62353,48,water_over_ai
+river basins,187,0,106.687,0.0,2.61822,79,water_over_ai
+provided correct,183,0,104.405,0.0,2.59665,99,water_over_ai
+provided correct acknowledgement,183,0,104.405,0.0,2.59665,99,water_over_ai
+acknowledgement given,183,0,104.405,0.0,2.59665,99,water_over_ai
+correct acknowledgement given,183,0,104.405,0.0,2.59665,99,water_over_ai
+correct acknowledgement,183,0,104.405,0.0,2.59665,99,water_over_ai
+water system,182,0,103.834,0.0,2.59119,63,water_over_ai
+creative commons attribution,177,0,100.982,0.0,2.56341,174,water_over_ai
+commons attribution,177,0,100.982,0.0,2.56341,174,water_over_ai
+heavy precipitation,177,0,100.982,0.0,2.56341,23,water_over_ai
+conflict interest,176,0,100.411,0.0,2.55776,92,water_over_ai
+era land,176,0,100.411,0.0,2.55776,31,water_over_ai
+drinking water quality,172,0,98.129,0.0,2.53483,39,water_over_ai
+access water,172,0,98.129,0.0,2.53483,59,water_over_ai
+flow paths,171,0,97.558,0.0,2.52902,63,water_over_ai
+treatment plant,164,0,93.565,0.0,2.48735,81,water_over_ai
+pdf download,164,0,93.565,0.0,2.48735,134,water_over_ai
+water security,163,0,92.994,0.0,2.48125,88,water_over_ai
+privacy policy,163,0,92.994,0.0,2.48125,152,water_over_ai
+flood events,161,0,91.853,0.0,2.46894,76,water_over_ai
+rainy season,156,0,89.001,0.0,2.43749,52,water_over_ai
+south africa,155,0,88.43,0.0,2.43108,55,water_over_ai
+ghg emissions,154,0,87.86,0.0,2.42463,11,water_over_ai
+treatment plants,152,0,86.719,0.0,2.4116,85,water_over_ai
+daily streamflow,151,0,86.148,0.0,2.40502,30,water_over_ai
+functional groups,151,0,86.148,0.0,2.40502,48,water_over_ai
+snow depth,150,0,85.578,0.0,2.3984,24,water_over_ai
+distribution reproduction,150,0,85.578,0.0,2.3984,120,water_over_ai
+urban areas,150,0,85.578,0.0,2.3984,86,water_over_ai
+water allocation,149,0,85.007,0.0,2.39173,38,water_over_ai
+groundwater flow,148,0,84.437,0.0,2.38502,72,water_over_ai
+water flow,148,0,84.437,0.0,2.38502,74,water_over_ai
+correlation coefficient,146,0,83.296,0.0,2.37146,77,water_over_ai
+water conservation,144,0,82.155,0.0,2.35772,33,water_over_ai
+plos water,142,0,81.013,0.0,2.34378,91,water_over_ai
+policy terms,142,0,81.013,0.0,2.34378,142,water_over_ai
+terms conditions,142,0,81.013,0.0,2.34378,142,water_over_ai
+ion exchange,141,0,80.443,0.0,2.33674,33,water_over_ai
+privacy policy terms,141,0,80.443,0.0,2.33674,141,water_over_ai
+clean water,141,0,80.443,0.0,2.33674,70,water_over_ai
+river channel,139,0,79.302,0.0,2.3225,24,water_over_ai
+risk management,138,0,78.731,0.0,2.31531,47,water_over_ai
+water temperature,138,0,78.731,0.0,2.31531,70,water_over_ai
+return period,138,0,78.731,0.0,2.31531,31,water_over_ai
+membrane surface,138,0,78.731,0.0,2.31531,25,water_over_ai
+groundwater levels,137,0,78.161,0.0,2.30806,54,water_over_ai
+hydrological conditions,136,0,77.59,0.0,2.30076,69,water_over_ai
+electrical conductivity,132,0,75.308,0.0,2.27102,66,water_over_ai
+same time,132,0,75.308,0.0,2.27102,106,water_over_ai
+policy terms conditions,130,0,74.167,0.0,2.25581,130,water_over_ai
+journal docx,130,0,74.167,0.0,2.25581,49,water_over_ai
+ssp ssp,129,0,73.597,0.0,2.24812,35,water_over_ai
+request permission,129,0,73.597,0.0,2.24812,43,water_over_ai
+public health,387,1,220.79,15.604,2.24554,184,water_over_ai
+heavy metals,128,0,73.026,0.0,2.24037,47,water_over_ai
+extreme precipitation,128,0,73.026,0.0,2.24037,50,water_over_ai
+water stress,128,0,73.026,0.0,2.24037,60,water_over_ai
+runoff generation,127,0,72.456,0.0,2.23255,66,water_over_ai
+necessarily represent,127,0,72.456,0.0,2.23255,126,water_over_ai
+model calibration,127,0,72.456,0.0,2.23255,69,water_over_ai
+water resource management,126,0,71.885,0.0,2.22468,91,water_over_ai
+all three,125,0,71.315,0.0,2.21674,86,water_over_ai
+organic carbon,125,0,71.315,0.0,2.21674,73,water_over_ai
+river water,125,0,71.315,0.0,2.21674,51,water_over_ai
+wet season,124,0,70.744,0.0,2.20874,52,water_over_ai
+river discharge,124,0,70.744,0.0,2.20874,49,water_over_ai
+water users,124,0,70.744,0.0,2.20874,50,water_over_ai
+adsorption capacity,121,0,69.033,0.0,2.18435,37,water_over_ai
+science water,121,0,69.033,0.0,2.18435,91,water_over_ai
+water flux,121,0,69.033,0.0,2.18435,30,water_over_ai
+publicly available,121,0,69.033,0.0,2.18435,96,water_over_ai
+water technology,120,0,68.462,0.0,2.17609,91,water_over_ai
+original author,120,0,68.462,0.0,2.17609,120,water_over_ai
+dissolved oxygen,120,0,68.462,0.0,2.17609,72,water_over_ai
+mathop sum,120,0,68.462,0.0,2.17609,14,water_over_ai
+water depth,120,0,68.462,0.0,2.17609,42,water_over_ai
+authors necessarily represent,120,0,68.462,0.0,2.17609,120,water_over_ai
+supporting information,119,0,67.892,0.0,2.16775,108,water_over_ai
+any other,119,0,67.892,0.0,2.16775,117,water_over_ai
+treatment systems,118,0,67.321,0.0,2.15935,65,water_over_ai
+calibration validation,118,0,67.321,0.0,2.15935,60,water_over_ai
+science water technology,117,0,66.751,0.0,2.15088,88,water_over_ai
+environmental science water,117,0,66.751,0.0,2.15088,88,water_over_ai
+solely authors,117,0,66.751,0.0,2.15088,117,water_over_ai
+solely authors necessarily,117,0,66.751,0.0,2.15088,117,water_over_ai
+climate change,1054,4,601.325,62.415,2.14803,361,water_over_ai
+per day,116,0,66.18,0.0,2.14233,74,water_over_ai
+editors reviewers,116,0,66.18,0.0,2.14233,116,water_over_ai
+residence time,116,0,66.18,0.0,2.14233,62,water_over_ai
+climatic conditions,116,0,66.18,0.0,2.14233,77,water_over_ai
+necessarily reflect,116,0,66.18,0.0,2.14233,111,water_over_ai
+sum limits,116,0,66.18,0.0,2.14233,13,water_over_ai
+affiliated organizations,115,0,65.609,0.0,2.13371,115,water_over_ai
+evaluated claim made,115,0,65.609,0.0,2.13371,115,water_over_ai
+publisher editors reviewers,115,0,65.609,0.0,2.13371,115,water_over_ai
+manufacturer guaranteed endorsed,115,0,65.609,0.0,2.13371,115,water_over_ai
+evaluated claim,115,0,65.609,0.0,2.13371,115,water_over_ai
+any product evaluated,115,0,65.609,0.0,2.13371,115,water_over_ai
+expressed solely authors,115,0,65.609,0.0,2.13371,115,water_over_ai
+all claims,115,0,65.609,0.0,2.13371,115,water_over_ai
+all claims expressed,115,0,65.609,0.0,2.13371,115,water_over_ai
+treatment processes,115,0,65.609,0.0,2.13371,61,water_over_ai
+publisher editors,115,0,65.609,0.0,2.13371,115,water_over_ai
+represent affiliated organizations,115,0,65.609,0.0,2.13371,115,water_over_ai
+represent affiliated,115,0,65.609,0.0,2.13371,115,water_over_ai
+mathop sum limits,115,0,65.609,0.0,2.13371,13,water_over_ai
+necessarily represent affiliated,115,0,65.609,0.0,2.13371,115,water_over_ai
+lake water,115,0,65.609,0.0,2.13371,15,water_over_ai
+any product,115,0,65.609,0.0,2.13371,115,water_over_ai
+claims expressed solely,115,0,65.609,0.0,2.13371,115,water_over_ai
+organizations publisher editors,115,0,65.609,0.0,2.13371,115,water_over_ai
+affiliated organizations publisher,115,0,65.609,0.0,2.13371,115,water_over_ai
+made manufacturer,115,0,65.609,0.0,2.13371,115,water_over_ai
+claims expressed,115,0,65.609,0.0,2.13371,115,water_over_ai
+per year,115,0,65.609,0.0,2.13371,73,water_over_ai
+organizations publisher,115,0,65.609,0.0,2.13371,115,water_over_ai
+made manufacturer guaranteed,115,0,65.609,0.0,2.13371,115,water_over_ai
+guaranteed endorsed publisher,115,0,65.609,0.0,2.13371,115,water_over_ai
+manufacturer guaranteed,115,0,65.609,0.0,2.13371,115,water_over_ai
+claim made manufacturer,115,0,65.609,0.0,2.13371,115,water_over_ai
+endorsed publisher,115,0,65.609,0.0,2.13371,115,water_over_ai
+expressed solely,115,0,65.609,0.0,2.13371,115,water_over_ai
+product evaluated claim,115,0,65.609,0.0,2.13371,115,water_over_ai
+reviewers any product,115,0,65.609,0.0,2.13371,115,water_over_ai
+product evaluated,115,0,65.609,0.0,2.13371,115,water_over_ai
+reviewers any,115,0,65.609,0.0,2.13371,115,water_over_ai
+editors reviewers any,115,0,65.609,0.0,2.13371,115,water_over_ai
+claim made,115,0,65.609,0.0,2.13371,115,water_over_ai
+guaranteed endorsed,115,0,65.609,0.0,2.13371,115,water_over_ai
+all journals,114,0,65.039,0.0,2.12501,111,water_over_ai
+relatively low,114,0,65.039,0.0,2.12501,92,water_over_ai
+nitrogen removal,112,0,63.898,0.0,2.10739,29,water_over_ai
+search articles,112,0,63.898,0.0,2.10739,112,water_over_ai
+hydraulic conductivity,112,0,63.898,0.0,2.10739,56,water_over_ai
+provided original,111,0,63.327,0.0,2.09846,110,water_over_ai
+download citation,111,0,63.327,0.0,2.09846,111,water_over_ai
+licensed creative commons,110,0,62.757,0.0,2.08945,110,water_over_ai
+river flow,110,0,62.757,0.0,2.08945,47,water_over_ai
+terms creative commons,110,0,62.757,0.0,2.08945,110,water_over_ai
+distributed terms,110,0,62.757,0.0,2.08945,110,water_over_ai
+licensed creative,110,0,62.757,0.0,2.08945,110,water_over_ai
+each model,110,0,62.757,0.0,2.08945,53,water_over_ai
+visible light,110,0,62.757,0.0,2.08945,22,water_over_ai
+terms creative,110,0,62.757,0.0,2.08945,110,water_over_ai
+distributed terms creative,110,0,62.757,0.0,2.08945,110,water_over_ai
+published maps,109,0,62.186,0.0,2.08036,109,water_over_ai
+very high,109,0,62.186,0.0,2.08036,67,water_over_ai
+provided original author,109,0,62.186,0.0,2.08036,109,water_over_ai
+remains neutral,109,0,62.186,0.0,2.08036,109,water_over_ai
+maps institutional,108,0,61.616,0.0,2.07119,108,water_over_ai
+remains neutral regard,108,0,61.616,0.0,2.07119,108,water_over_ai
+maps institutional affiliations,108,0,61.616,0.0,2.07119,108,water_over_ai
+neutral regard jurisdictional,108,0,61.616,0.0,2.07119,108,water_over_ai
+published maps institutional,108,0,61.616,0.0,2.07119,108,water_over_ai
+regard jurisdictional claims,108,0,61.616,0.0,2.07119,108,water_over_ai
+views expressed,108,0,61.616,0.0,2.07119,108,water_over_ai
+institutional affiliations,108,0,61.616,0.0,2.07119,108,water_over_ai
+regard jurisdictional,108,0,61.616,0.0,2.07119,108,water_over_ai
+neutral regard,108,0,61.616,0.0,2.07119,108,water_over_ai
+higher values,108,0,61.616,0.0,2.07119,76,water_over_ai
+jurisdictional claims,108,0,61.616,0.0,2.07119,108,water_over_ai
+mass balance,108,0,61.616,0.0,2.07119,45,water_over_ai
+resource recovery,107,0,61.045,0.0,2.06193,35,water_over_ai
+see how,107,0,61.045,0.0,2.06193,107,water_over_ai
+ce-fum bc-cmc,107,0,61.045,0.0,2.06193,5,water_over_ai
+anaerobic digestion,107,0,61.045,0.0,2.06193,23,water_over_ai
+pearson correlation,107,0,61.045,0.0,2.06193,58,water_over_ai
+grid cells,107,0,61.045,0.0,2.06193,40,water_over_ai
+flow rate,322,1,183.707,15.604,2.06193,95,water_over_ai
+precipitation temperature,106,0,60.475,0.0,2.05258,71,water_over_ai
+copernicus publications,106,0,60.475,0.0,2.05258,100,water_over_ai
+see sect,106,0,60.475,0.0,2.05258,49,water_over_ai
+draft writing,106,0,60.475,0.0,2.05258,63,water_over_ai
+microbial community,106,0,60.475,0.0,2.05258,51,water_over_ai
+funding acquisition,106,0,60.475,0.0,2.05258,82,water_over_ai
+authors necessarily reflect,106,0,60.475,0.0,2.05258,104,water_over_ai
+future climate,106,0,60.475,0.0,2.05258,59,water_over_ai
+all other,106,0,60.475,0.0,2.05258,82,water_over_ai
+health risks,105,0,59.904,0.0,2.04315,76,water_over_ai
+necessarily reflect views,105,0,59.904,0.0,2.04315,103,water_over_ai
+reflect views,105,0,59.904,0.0,2.04315,103,water_over_ai
+journal download png,105,0,59.904,0.0,2.04315,40,water_over_ai
+journal download,105,0,59.904,0.0,2.04315,40,water_over_ai
+water distribution,105,0,59.904,0.0,2.04315,58,water_over_ai
+community members,105,0,59.904,0.0,2.04315,34,water_over_ai
+original draft writing,105,0,59.904,0.0,2.04315,62,water_over_ai
+pore size,105,0,59.904,0.0,2.04315,34,water_over_ai
+royal society,105,0,59.904,0.0,2.04315,103,water_over_ai
+root mean,104,0,59.334,0.0,2.03362,71,water_over_ai
+draft writing review,104,0,59.334,0.0,2.03362,62,water_over_ai
+water services,104,0,59.334,0.0,2.03362,43,water_over_ai
+wet dry,103,0,58.763,0.0,2.02401,70,water_over_ai
+bias correction,103,0,58.763,0.0,2.02401,37,water_over_ai
+read more,103,0,58.763,0.0,2.02401,103,water_over_ai
+mean values,103,0,58.763,0.0,2.02401,61,water_over_ai
+catchment area,103,0,58.763,0.0,2.02401,58,water_over_ai
+articles environmental,103,0,58.763,0.0,2.02401,88,water_over_ai
+high concentrations,103,0,58.763,0.0,2.02401,58,water_over_ai
+articles environmental science,103,0,58.763,0.0,2.02401,88,water_over_ai
+teaching learning,103,0,58.763,0.0,2.02401,102,water_over_ai
+society chemistry,103,0,58.763,0.0,2.02401,101,water_over_ai
+royal society chemistry,103,0,58.763,0.0,2.02401,101,water_over_ai
+hybrid models,102,0,58.193,0.0,2.0143,12,water_over_ai
+funding author,102,0,58.193,0.0,2.0143,102,water_over_ai
+root zone,102,0,58.193,0.0,2.0143,36,water_over_ai
+groundwater storage,102,0,58.193,0.0,2.0143,45,water_over_ai
+syst sci,101,0,57.622,0.0,2.0045,101,water_over_ai
+human health,101,0,57.622,0.0,2.0045,73,water_over_ai
+earth syst sci,101,0,57.622,0.0,2.0045,101,water_over_ai
+first published,101,0,57.622,0.0,2.0045,101,water_over_ai
+geographical representation,101,0,57.622,0.0,2.0045,101,water_over_ai
+climate model,101,0,57.622,0.0,2.0045,42,water_over_ai
+earth syst,101,0,57.622,0.0,2.0045,101,water_over_ai
+share how,101,0,57.622,0.0,2.0045,101,water_over_ai
+tweet share search,100,0,57.052,0.0,1.99459,100,water_over_ai
+load content something,100,0,57.052,0.0,1.99459,100,water_over_ai
+advertisements rsc journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+note copernicus,100,0,57.052,0.0,1.99459,100,water_over_ai
+cited related,100,0,57.052,0.0,1.99459,100,water_over_ai
+links full-text xml,100,0,57.052,0.0,1.99459,100,water_over_ai
+facebook twitter,100,0,57.052,0.0,1.99459,100,water_over_ai
+browse books series,100,0,57.052,0.0,1.99459,100,water_over_ai
+full-text xml,100,0,57.052,0.0,1.99459,100,water_over_ai
+site uses,100,0,57.052,0.0,1.99459,100,water_over_ai
+teaching learning news,100,0,57.052,0.0,1.99459,100,water_over_ai
+expressed text authors,100,0,57.052,0.0,1.99459,100,water_over_ai
+world education chemistry,100,0,57.052,0.0,1.99459,100,water_over_ai
+how cite,100,0,57.052,0.0,1.99459,100,water_over_ai
+para oferecer,100,0,57.052,0.0,1.99459,100,water_over_ai
+appropriate place,100,0,57.052,0.0,1.99459,100,water_over_ai
+loading related content,100,0,57.052,0.0,1.99459,100,water_over_ai
+linkedin youtube,100,0,57.052,0.0,1.99459,100,water_over_ai
+ncia usu aacute,100,0,57.052,0.0,1.99459,100,water_over_ai
+usu aacute rio,100,0,57.052,0.0,1.99459,100,water_over_ai
+usu aacute,100,0,57.052,0.0,1.99459,100,water_over_ai
+journals current journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+cookies publishing,100,0,57.052,0.0,1.99459,100,water_over_ai
+related content spotlight,100,0,57.052,0.0,1.99459,100,water_over_ai
+wait load,100,0,57.052,0.0,1.99459,100,water_over_ai
+como este site,100,0,57.052,0.0,1.99459,100,water_over_ai
+cited related download,100,0,57.052,0.0,1.99459,100,water_over_ai
+index marinlit more,100,0,57.052,0.0,1.99459,100,water_over_ai
+search articles author,100,0,57.052,0.0,1.99459,100,water_over_ai
+updates chemspider merck,100,0,57.052,0.0,1.99459,100,water_over_ai
+publishing journals current,100,0,57.052,0.0,1.99459,100,water_over_ai
+more members librarians,100,0,57.052,0.0,1.99459,100,water_over_ai
+something went,100,0,57.052,0.0,1.99459,100,water_over_ai
+website collects cookies,100,0,57.052,0.0,1.99459,100,water_over_ai
+databases home membership,100,0,57.052,0.0,1.99459,100,water_over_ai
+related download,100,0,57.052,0.0,1.99459,100,water_over_ai
+download links pdf,100,0,57.052,0.0,1.99459,100,water_over_ai
+loading related,100,0,57.052,0.0,1.99459,100,water_over_ai
+current journals archive,100,0,57.052,0.0,1.99459,100,water_over_ai
+content something,100,0,57.052,0.0,1.99459,100,water_over_ai
+personal este,100,0,57.052,0.0,1.99459,100,water_over_ai
+again cited,100,0,57.052,0.0,1.99459,100,water_over_ai
+any other geographical,100,0,57.052,0.0,1.99459,100,water_over_ai
+members librarians,100,0,57.052,0.0,1.99459,100,water_over_ai
+contacts careers,100,0,57.052,0.0,1.99459,100,water_over_ai
+site uses cookies,100,0,57.052,0.0,1.99459,100,water_over_ai
+appropriate place names,100,0,57.052,0.0,1.99459,100,water_over_ai
+legal privacy,100,0,57.052,0.0,1.99459,100,water_over_ai
+options please,100,0,57.052,0.0,1.99459,100,water_over_ai
+jurisdictional claims made,100,0,57.052,0.0,1.99459,100,water_over_ai
+journals archive,100,0,57.052,0.0,1.99459,100,water_over_ai
+publishing journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+sell personal,100,0,57.052,0.0,1.99459,100,water_over_ai
+rss feeds blogs,100,0,57.052,0.0,1.99459,100,water_over_ai
+cookies para oferecer,100,0,57.052,0.0,1.99459,100,water_over_ai
+full-text xml bibtex,100,0,57.052,0.0,1.99459,100,water_over_ai
+more how,100,0,57.052,0.0,1.99459,100,water_over_ai
+databases teaching,100,0,57.052,0.0,1.99459,100,water_over_ai
+rsc journals books,100,0,57.052,0.0,1.99459,100,water_over_ai
+social activity,100,0,57.052,0.0,1.99459,100,water_over_ai
+index marinlit,100,0,57.052,0.0,1.99459,100,water_over_ai
+librarians subscribe,100,0,57.052,0.0,1.99459,100,water_over_ai
+campaigning outreach,100,0,57.052,0.0,1.99459,100,water_over_ai
+place names,100,0,57.052,0.0,1.99459,100,water_over_ai
+journals archive journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+oferecer uma,100,0,57.052,0.0,1.99459,100,water_over_ai
+temperature precipitation,100,0,57.052,0.0,1.99459,61,water_over_ai
+authors editors,100,0,57.052,0.0,1.99459,100,water_over_ai
+download links full-text,100,0,57.052,0.0,1.99459,100,water_over_ai
+related download options,100,0,57.052,0.0,1.99459,100,water_over_ai
+referencemanager refworks,100,0,57.052,0.0,1.99459,100,water_over_ai
+help legal privacy,100,0,57.052,0.0,1.99459,100,water_over_ai
+learning news events,100,0,57.052,0.0,1.99459,100,water_over_ai
+spotlight advertisements rsc,100,0,57.052,0.0,1.99459,100,water_over_ai
+community campaigning outreach,100,0,57.052,0.0,1.99459,100,water_over_ai
+linkedin youtube royal,100,0,57.052,0.0,1.99459,100,water_over_ai
+wait load content,100,0,57.052,0.0,1.99459,100,water_over_ai
+text published maps,100,0,57.052,0.0,1.99459,100,water_over_ai
+oferecer uma melhor,100,0,57.052,0.0,1.99459,100,water_over_ai
+reflect views publisher,100,0,57.052,0.0,1.99459,100,water_over_ai
+social activity tweet,100,0,57.052,0.0,1.99459,100,water_over_ai
+procite referencemanager refworks,100,0,57.052,0.0,1.99459,100,water_over_ai
+something went wrong,100,0,57.052,0.0,1.99459,100,water_over_ai
+citation environ,100,0,57.052,0.0,1.99459,100,water_over_ai
+home membership professional,100,0,57.052,0.0,1.99459,100,water_over_ai
+try again,100,0,57.052,0.0,1.99459,100,water_over_ai
+editors databases literature,100,0,57.052,0.0,1.99459,100,water_over_ai
+literature updates,100,0,57.052,0.0,1.99459,100,water_over_ai
+download citation environ,100,0,57.052,0.0,1.99459,100,water_over_ai
+databases home,100,0,57.052,0.0,1.99459,100,water_over_ai
+usa cookies,100,0,57.052,0.0,1.99459,100,water_over_ai
+aacute rio veja,100,0,57.052,0.0,1.99459,100,water_over_ai
+endnote share,100,0,57.052,0.0,1.99459,100,water_over_ai
+xml bibtex endnote,100,0,57.052,0.0,1.99459,100,water_over_ai
+procite referencemanager,100,0,57.052,0.0,1.99459,100,water_over_ai
+how site,100,0,57.052,0.0,1.99459,100,water_over_ai
+feeds blogs,100,0,57.052,0.0,1.99459,100,water_over_ai
+veja como este,100,0,57.052,0.0,1.99459,100,water_over_ai
+books browse,100,0,57.052,0.0,1.99459,100,water_over_ai
+activity tweet share,100,0,57.052,0.0,1.99459,100,water_over_ai
+went wrong,100,0,57.052,0.0,1.99459,100,water_over_ai
+access historical,100,0,57.052,0.0,1.99459,100,water_over_ai
+open url social,100,0,57.052,0.0,1.99459,100,water_over_ai
+deliver better,100,0,57.052,0.0,1.99459,100,water_over_ai
+articles author,100,0,57.052,0.0,1.99459,100,water_over_ai
+share search,100,0,57.052,0.0,1.99459,100,water_over_ai
+note copernicus publications,100,0,57.052,0.0,1.99459,100,water_over_ai
+cookies deliver better,100,0,57.052,0.0,1.99459,100,water_over_ai
+como este,100,0,57.052,0.0,1.99459,100,water_over_ai
+rsc journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+este site coleta,100,0,57.052,0.0,1.99459,100,water_over_ai
+more members,100,0,57.052,0.0,1.99459,100,water_over_ai
+other geographical,100,0,57.052,0.0,1.99459,100,water_over_ai
+news events locations,100,0,57.052,0.0,1.99459,100,water_over_ai
+outreach journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+databases teaching learning,100,0,57.052,0.0,1.99459,100,water_over_ai
+journals all journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+browse books,100,0,57.052,0.0,1.99459,100,water_over_ai
+better user,100,0,57.052,0.0,1.99459,100,water_over_ai
+endnote medline,100,0,57.052,0.0,1.99459,100,water_over_ai
+sci hess received,100,0,57.052,0.0,1.99459,100,water_over_ai
+try again cited,100,0,57.052,0.0,1.99459,100,water_over_ai
+cookies sell,100,0,57.052,0.0,1.99459,100,water_over_ai
+endnote share how,100,0,57.052,0.0,1.99459,100,water_over_ai
+experience see how,100,0,57.052,0.0,1.99459,100,water_over_ai
+open url,100,0,57.052,0.0,1.99459,100,water_over_ai
+merck index marinlit,100,0,57.052,0.0,1.99459,100,water_over_ai
+wrong try again,100,0,57.052,0.0,1.99459,100,water_over_ai
+coleta cookies para,100,0,57.052,0.0,1.99459,100,water_over_ai
+education chemistry,100,0,57.052,0.0,1.99459,100,water_over_ai
+historical collection,100,0,57.052,0.0,1.99459,100,water_over_ai
+para oferecer uma,100,0,57.052,0.0,1.99459,100,water_over_ai
+claims made text,100,0,57.052,0.0,1.99459,100,water_over_ai
+updates chemspider,100,0,57.052,0.0,1.99459,100,water_over_ai
+registered charity number,100,0,57.052,0.0,1.99459,100,water_over_ai
+views expressed text,100,0,57.052,0.0,1.99459,100,water_over_ai
+all journals books,100,0,57.052,0.0,1.99459,100,water_over_ai
+veja como,100,0,57.052,0.0,1.99459,100,water_over_ai
+journals books browse,100,0,57.052,0.0,1.99459,100,water_over_ai
+review statement,100,0,57.052,0.0,1.99459,100,water_over_ai
+books browse books,100,0,57.052,0.0,1.99459,100,water_over_ai
+careers awards funding,100,0,57.052,0.0,1.99459,100,water_over_ai
+cookies publishing journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+syst sci hess,100,0,57.052,0.0,1.99459,100,water_over_ai
+current journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+marinlit more,100,0,57.052,0.0,1.99459,100,water_over_ai
+xml bibtex,100,0,57.052,0.0,1.99459,100,water_over_ai
+locations contacts,100,0,57.052,0.0,1.99459,100,water_over_ai
+world education,100,0,57.052,0.0,1.99459,100,water_over_ai
+chemistry registered,100,0,57.052,0.0,1.99459,100,water_over_ai
+librarians subscribe rss,100,0,57.052,0.0,1.99459,100,water_over_ai
+see how site,100,0,57.052,0.0,1.99459,100,water_over_ai
+society chemistry registered,100,0,57.052,0.0,1.99459,100,water_over_ai
+advertise help legal,100,0,57.052,0.0,1.99459,100,water_over_ai
+chemistry world education,100,0,57.052,0.0,1.99459,100,water_over_ai
+registered charity,100,0,57.052,0.0,1.99459,100,water_over_ai
+related content,100,0,57.052,0.0,1.99459,100,water_over_ai
+advertisements rsc,100,0,57.052,0.0,1.99459,100,water_over_ai
+publisher note copernicus,100,0,57.052,0.0,1.99459,100,water_over_ai
+marinlit more members,100,0,57.052,0.0,1.99459,100,water_over_ai
+share how cite,100,0,57.052,0.0,1.99459,100,water_over_ai
+site usa,100,0,57.052,0.0,1.99459,100,water_over_ai
+other geographical representation,100,0,57.052,0.0,1.99459,100,water_over_ai
+options please wait,100,0,57.052,0.0,1.99459,100,water_over_ai
+campaigning outreach journals,100,0,57.052,0.0,1.99459,100,water_over_ai
+content something went,100,0,57.052,0.0,1.99459,100,water_over_ai
+statement edited,100,0,57.052,0.0,1.99459,100,water_over_ai
+terms conditions facebook,100,0,57.052,0.0,1.99459,100,water_over_ai
+activity tweet,100,0,57.052,0.0,1.99459,100,water_over_ai
+charity number website,100,0,57.052,0.0,1.99459,100,water_over_ai
+affiliations any other,100,0,57.052,0.0,1.99459,100,water_over_ai

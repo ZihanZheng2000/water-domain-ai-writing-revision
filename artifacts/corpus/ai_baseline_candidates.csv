@@ -1,0 +1,7 @@
+dataset_id,source,fit,unit,priority,url,notes
+CogniSAL/MDAIGT,Hugging Face,multi-domain AI-generated text detection; includes academic domain per dataset card,likely samples/passages,high,https://huggingface.co/datasets/CogniSAL/MDAIGT,public general AI-academic candidate
+artnitolog/llm-generated-texts,Hugging Face,parallel human and LLM generated texts across domains,samples/passages,medium,https://huggingface.co/datasets/artnitolog/llm-generated-texts,may be less academic; inspect columns
+browndw/human-ai-parallel-corpus,Hugging Face,human-AI parallel corpus,samples/passages,medium,https://huggingface.co/datasets/browndw/human-ai-parallel-corpus,inspect domain mix
+PursuitOfDataScience/arxiv-llama4-maverick-abstract,Hugging Face,AI-generated abstracts based on arXiv summarization,abstracts,high-if-accessible,https://huggingface.co/datasets/PursuitOfDataScience/arxiv-llama4-maverick-abstract,scientific abstract-level baseline
+CoAuthor,Stanford,human-AI collaborative writing sessions with GPT-3,session edits/passages,medium,https://coauthor.stanford.edu/,not necessarily academic science; useful for AI phrasing
+Nigerian Academic Writing Corpus AI component,Mendeley Data,6000 AI-generated academic essays from six LLMs,essay/full text,high,https://data.mendeley.com/datasets/mfyx7pxwws,promising article/essay-level academic AI baseline; verify access/license

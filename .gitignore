@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.env
+.env.*
+venv/
+.venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large or potentially restricted corpus artifacts
+artifacts/corpus/text/
+artifacts/corpus/sections/
+artifacts/corpus/metadata_raw/
+artifacts/corpus/raw/
+artifacts/corpus/probe_samples/
+artifacts/feasibility/sample-downloads/
+
+# Local logs or temporary exports
+*.log
+tmp/
+temp/

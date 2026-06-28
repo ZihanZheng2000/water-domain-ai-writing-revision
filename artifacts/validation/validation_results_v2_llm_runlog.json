@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "reason": "",
+  "model": "gpt-5-mini",
+  "temperature": 0.2,
+  "limit": 50,
+  "date_utc": "2026-06-04T01:07:42.347447+00:00",
+  "source": "artifacts\\validation\\validation_passages_v1.csv",
+  "output": "artifacts\\validation\\validation_results_v2_llm.csv",
+  "rows_written": 44,
+  "errors": []
+}

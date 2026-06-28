@@ -1,0 +1,37 @@
+{
+  "original": {
+    "mean_word_count": 211.364,
+    "mean_ai_marker_count": 3.841,
+    "mean_ai_markers_per_1000": 18.541,
+    "mean_water_phrase_count": 0.364,
+    "mean_water_phrases_per_1000": 1.566,
+    "mean_water_verb_count": 1.409,
+    "mean_water_verbs_per_1000": 6.812
+  },
+  "generic_llm_polish": {
+    "mean_word_count": 211.136,
+    "mean_ai_marker_count": 2.636,
+    "mean_ai_markers_per_1000": 12.645,
+    "mean_water_phrase_count": 0.364,
+    "mean_water_phrases_per_1000": 1.567,
+    "mean_water_verb_count": 1.409,
+    "mean_water_verbs_per_1000": 6.817
+  },
+  "water_skill_revision": {
+    "mean_word_count": 210.455,
+    "mean_ai_marker_count": 1.659,
+    "mean_ai_markers_per_1000": 8.003,
+    "mean_water_phrase_count": 0.977,
+    "mean_water_phrases_per_1000": 4.647,
+    "mean_water_verb_count": 2.318,
+    "mean_water_verbs_per_1000": 11.224
+  },
+  "generic_similarity_to_original": 0.9459,
+  "water_skill_similarity_to_original": 0.8881,
+  "domain_tier_counts": {
+    "water_related": 9,
+    "environment_related": 35
+  },
+  "n_passages": 44,
+  "method_note": "Automated v1 validation uses deterministic rule/protocol revisions, not an external LLM API."
+}
