@@ -8,6 +8,16 @@ The central use case is:
 
 The project is not a general AI detector and not a full-paper writing system. It is a transparent revision workflow for aligning wording with water-science journal conventions while preserving scientific meaning.
 
+## Auto-Research Application
+
+This project was developed using the [Human–AI Collaborative Science Framework](https://github.com/ZihanZheng2000/human-ai-collaborative-science-framework). The retained research packages illustrate a staged, human-gated workflow from question formulation to computational analysis, reporting and review.
+
+- **Planning:** define the corpus-calibration question, comparison groups and feasibility constraints ([planning package](packages/planning-package.md)).
+- **Execution and iteration:** collect and process corpus texts, compute lexical statistics, and redirect the analysis from noun-heavy keyness toward writing-oriented verbs, modifiers and phrase patterns ([modeling package](packages/modeling-package.md)).
+- **Reporting and review:** construct a reusable revision skill, run preliminary passage-level validation, produce a manuscript and figures, and document citation corrections and evaluation limitations ([reporting](packages/reporting-package.md), [reviewing](packages/reviewing-package.md)).
+
+The packages record stage decisions and concrete revisions. They are evidence of a research workflow, not a complete original tool-call transcript. Independent expert validation remains pending.
+
 ## Repository Structure
 
 ```text
